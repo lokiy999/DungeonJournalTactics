@@ -617,7 +617,7 @@ local TACTICS = {
             "Curse of Thorns: the target takes twice the damage they deal. They stop attacking until it's decursed - except the tank, who keeps going.",
             "Thorned Roots: the rooted player takes 20% of their max health every second for 8 seconds. Healers heal them; no one is assigned.",
             "Kick: a player is knocked 50 yards into the death realm (Disembodied). They can see the death realm mobs, and they die if one catches them. They run around the small outside area, away from the mobs.",
-            "If the mobs end up where the boss is, the kicked player tells the raid and the boss is moved to another spot (never the middle) - only when they say it's needed. Healers always stay where they are.",
+            "If the mobs end up where the boss is, the kicked player tells the raid and the tank and ranged swap entrances: the tank takes the boss to the ranged entrance and the ranged go to the tank's - only when they say it's needed. Healers always stay where they are.",
         },
     },
 
