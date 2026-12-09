@@ -577,6 +577,31 @@ local TACTICS = {
         },
     },
 
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. Shared Sentence is explained the
+    -- way the raid is told it (go to the reflector), not with the early/late damage split in the journal.
+    -- Not known yet: whether Pummel hits casters.
+    vishas = {
+        title = "Vishas",
+        lines = {
+            sep("Positions"),
+            "The room has four corners. Each corner except the entrance (the one with the door to his room) has a table that Atonement can teleport a player to.",
+            "DPS follow the boss. Healers stand close enough to him to be healed (see his aura).",
+            sep("His aura"),
+            "Near him you deal 50% less damage but can be healed. Far from him you deal full damage but can't be healed.",
+            "Ranged can weave in and out: go out for full damage while your health is full, come back in when you need healing.",
+            sep("Shared Sentence (the big one)"),
+            "A player gets a skull above their head. After 3 seconds it turns into a cross.",
+            "With the cross, anyone they touch dies. They go to the reflector (usually marked Star, a warrior), who reflects it back onto the boss.",
+            "If the reflector is the one sentenced, someone else has to reflect it before they die.",
+            "A paladin can also remove it with Blessing of Protection.",
+            sep("Other mechanics"),
+            "Atonement: anyone except the boss tank can be teleported to a table and stunned. Healers heal them, and the tank drags the boss towards that table so the player is inside his aura and can be healed.",
+            "Ordeal Grip: a paladin tank removes it; otherwise one player who can is told to do it.",
+            "Shadow Word: Pain: it's reapplied too quickly to remove, so ignore it.",
+            "Pummel: not seen on casters yet; still to find out.",
+        },
+    },
+
     -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. Not confirmed: the ~10 yd
     -- pull-in range, Tranquilizing Shot removing Enrage.
     herod = {
