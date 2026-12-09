@@ -607,7 +607,7 @@ local TACTICS = {
         title = "Brother Michael",
         lines = {
             sep("Positions"),
-            "The room has 4 entrances. The tank takes one, the ranged stand at the one opposite, and one healer stands at each of the other two. Melee stand on the boss.",
+            "The room has 4 entrances. The tank holds him at one of them - never in the middle of the room. The ranged stand at the entrance opposite, and one healer stands at each of the other two. Melee stand on the boss.",
             sep("Tanks"),
             "Four Finger Death Punch: the tank gets a stack every 10 seconds and explodes at 4. Swap at 2 stacks. That leaves time to taunt again, or for someone else to taunt, if the taunt is resisted - by 3 stacks at the latest.",
             sep("Mechanics"),
@@ -617,7 +617,7 @@ local TACTICS = {
             "Curse of Thorns: the target takes twice the damage they deal. They stop attacking until it's decursed - except the tank, who keeps going.",
             "Thorned Roots: the rooted player takes 20% of their max health every second for 8 seconds. Healers heal them; no one is assigned.",
             "Kick: a player is knocked 50 yards into the death realm (Disembodied). They can see the death realm mobs, and they die if one catches them. They run around the small outside area, away from the mobs.",
-            "If the mobs end up where the boss is, the kicked player tells the raid and the boss is moved to another spot - only when they say it's needed. Healers always stay where they are.",
+            "If the mobs end up where the boss is, the kicked player tells the raid and the boss is moved to another spot (never the middle) - only when they say it's needed. Healers always stay where they are.",
         },
     },
 
