@@ -11,3 +11,5 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   broadcast sections and recommended resistances for the other bosses, Hederine's unverified line, the merge.
 - Brigitte Abbendis (SM) tactics: pre-pull groups and marks, phase 1 run-across and mana burn, phase 2 lanes and
   horses, written with Lokiy from how Lokiy explains the fight. Placeholders: melee yell, charge interval.
+- Herod (SM) tactics: positions, Blades of Light, Echo Clap, Demoralized, Bladestorm pull-in and the walk up the
+  stairs, Death Wish cooldowns, the Trainees after the kill. Written with Lokiy.

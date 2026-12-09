@@ -577,6 +577,31 @@ local TACTICS = {
         },
     },
 
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. Not confirmed: the ~10 yd
+    -- pull-in range, Tranquilizing Shot removing Enrage.
+    herod = {
+        title = "Herod",
+        lines = {
+            sep("Pre-pull"),
+            "Everyone walks up the stairs together.",
+            sep("Pull"),
+            "The tank jumps down to the centre and pulls Herod there. No DPS until he's in position.",
+            sep("Positions"),
+            "Melee stand near Herod, ranged on top of the stairs. Only the tank stands in front of him (Cleaving Blow).",
+            sep("Mechanics"),
+            "Blades of Light: when he yells it, every melee player without his aggro moves away from him - it hits everyone close to him 2 seconds later, with a bleed.",
+            "Echo Clap: casters stay far enough from Herod that it doesn't reach them - it interrupts and locks that spell school for 5 seconds.",
+            "Demoralized: healers do damage to Herod to lower their stacks. At 5 stacks you get Cowardice - feared for 8 seconds, with his aggro.",
+            "Bladestorm: when he yells 'Light give me strength', get within about 10 yards of him (not confirmed) - anyone further away is pulled in to him and his Bladestorm. Then everyone walks up the stairs: each Bladestorm reaches further than the last.",
+            "Don't get too close at the end of Bladestorm - he moves just before the last hit.",
+            "After Bladestorm he charges whoever had the most threat when he cast it - the tank keeps top threat so the charge goes to them.",
+            "Enrage stacks up to 20 times (+5% melee damage each). Hunters' Tranquilizing Shot may remove it (not confirmed).",
+            "Death Wish after 3 minutes: +50% attack speed and +15% crit for him, and he takes 15% more damage. Healers and tanks save their cooldowns for it.",
+            sep("After the kill"),
+            "20 Scarlet Trainees spawn at the top of the stairs when he dies. Everyone jumps down and the tanks pick them up.",
+        },
+    },
+
     -- Blackwing Lair test entry - resistances-only, no tactics text yet.
     -- Ebonroc and Flamegor are fought together as one encounter (BWL.lua's
     -- "ebonroc_flamegor" key), so one entry covers both.
