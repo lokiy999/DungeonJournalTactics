@@ -14,3 +14,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
 - Herod (SM) tactics: positions, Blades of Light, Echo Clap, Demoralized, Bladestorm pull-in and the walk up the
   stairs, Death Wish cooldowns, the Trainees after the kill. Written with Lokiy.
 - SM Herod: 2.7 sec to get in on the Bladestorm yell, immune during Bladestorm, Echo Clap reaches 50 yards.
+- Brother Michael (SM) tactics: positions, the tank swap at 2 stacks, Inner Fire, Soulbind, Curse of Thorns, Kick and the death realm. Written with Lokiy.

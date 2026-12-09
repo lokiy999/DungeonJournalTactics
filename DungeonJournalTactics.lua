@@ -602,6 +602,25 @@ local TACTICS = {
         },
     },
 
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. Not written yet: where melee stand.
+    brother_michael = {
+        title = "Brother Michael",
+        lines = {
+            sep("Positions"),
+            "The room has 4 entrances. The tank takes one, the ranged stand at the one opposite, and one healer stands at each of the other two.",
+            sep("Tanks"),
+            "Four Finger Death Punch: the tank gets a stack every 10 seconds and explodes at 4. Swap at 2 stacks. That leaves time to taunt again, or for someone else to taunt, if the taunt is resisted - by 3 stacks at the latest.",
+            sep("Mechanics"),
+            "Inner Fire: priests and shamans dispel or purge it as soon as he gets it (+20% damage done, -20% damage taken).",
+            "Grip Break: everyone within 5 yards of him is disarmed for 6 seconds.",
+            "Soulbind: everyone in his line of sight, him included, is linked for 8 seconds and shares 20% of the damage taken. No damage on the boss until it's gone.",
+            "Curse of Thorns: the target takes twice the damage they deal. They stop attacking until it's decursed - except the tank, who keeps going.",
+            "Thorned Roots: the rooted player takes 20% of their max health every second for 8 seconds. Healers heal them; no one is assigned.",
+            "Kick: a player is knocked 50 yards into the death realm (Disembodied). They can see the death realm mobs, and they die if one catches them. They run around the small outside area, away from the mobs.",
+            "If the mobs end up where the boss is, the kicked player tells the raid and the boss is moved to another spot - only when they say it's needed. Healers always stay where they are.",
+        },
+    },
+
     -- Blackwing Lair test entry - resistances-only, no tactics text yet.
     -- Ebonroc and Flamegor are fought together as one encounter (BWL.lua's
     -- "ebonroc_flamegor" key), so one entry covers both.
