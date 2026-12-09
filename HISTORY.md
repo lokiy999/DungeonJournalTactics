@@ -21,6 +21,6 @@ matches a journal entry).
   Others the guide implies (e.g. Onyxia FR, Azuregos FrR, Hederine NR) need Lokiy's numbers.
 - **Brigitte placeholders:** her melee yell (X), the charge interval (X), when the melee add packs spawn and
   whom they go for; Close Quarters Combat Experience: how to see it's active. Herod: the ~10 yd pull-in range
-  and Tranquilizing Shot on Enrage are unconfirmed. Brother Michael: where melee stand is not written yet.
+  and Tranquilizing Shot on Enrage are unconfirmed.
 - **Unverified line:** Hederine's Bloating Toxins targeting says "(assumption; might be highest/2nd highest)".
 - **Merge `raid-tactics-content` into `main`** (8 commits ahead) together with DungeonJournal's merge.

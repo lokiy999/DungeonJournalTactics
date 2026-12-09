@@ -602,12 +602,12 @@ local TACTICS = {
         },
     },
 
-    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. Not written yet: where melee stand.
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight.
     brother_michael = {
         title = "Brother Michael",
         lines = {
             sep("Positions"),
-            "The room has 4 entrances. The tank takes one, the ranged stand at the one opposite, and one healer stands at each of the other two.",
+            "The room has 4 entrances. The tank takes one, the ranged stand at the one opposite, and one healer stands at each of the other two. Melee stand on the boss.",
             sep("Tanks"),
             "Four Finger Death Punch: the tank gets a stack every 10 seconds and explodes at 4. Swap at 2 stacks. That leaves time to taunt again, or for someone else to taunt, if the taunt is resisted - by 3 stacks at the latest.",
             sep("Mechanics"),
