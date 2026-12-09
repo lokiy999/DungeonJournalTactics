@@ -528,11 +528,52 @@ local TACTICS = {
         },
     },
 
+    ------------------------------------------------------------
+    -- Scarlet Monastery
+    ------------------------------------------------------------
+
     loksey = {
         title = "Loksey",
         lines = {
             sep("Mechanics"),
             "Tank shaman should drop Tremor Totem - its Sleep immunity blocks Tranquilizing Poison's sleep, letting the tank keep their Frenzy effect instead of losing it.",
+        },
+    },
+
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight to the raid (10 players).
+    -- Not confirmed yet: her melee yell (X), the melee add packs' timing and target, the charge
+    -- interval (X), and that "her charge" is Trampling Charge + Crash (Lokiy: probably).
+    brigitte = {
+        title = "Brigitte Abbendis",
+        lines = {
+            sep("Pre-pull"),
+            "10 players in two groups of 5. G1 goes left of the wooden wall at the entrance to the shooting ground, G2 goes right.",
+            "Mark Brigitte with Cross and the Sharpshooters with anything except Skull and Cross.",
+            "Each group needs a tank and one high-HP non-tank who runs in front (the runners). Mark both runners.",
+            "Name your mana burners: priests, hunters, warlocks and rogues with the mana-burn talent.",
+            sep("Phase 1 - Run across"),
+            "On the pull, both groups run to the far side with the runners in front.",
+            "Explosive Shot goes to the player closest to the Sharpshooters and Brigitte - that should be one of the runners. It knocks back and silences everyone near its target, so nobody else gets close to the runners.",
+            "Volley lands on random players and the Sharpshooters shoot whoever has aggro (usually healers). Heal through it while running.",
+            sep("Phase 1 - At the far side"),
+            "Once Brigitte goes melee she yells: X. Tank 1 picks her up and drags her back to where the raid started. Tank 2 picks up the Sharpshooters and the DPS kill them.",
+            "Mana burners walk with Brigitte and drain her mana - with no mana she can't cast Consecration.",
+            "Consecration lands on the closest and the furthest player. Tank 1 takes the closest; one DPS stands furthest from her to take the other, and healers keep that DPS alive.",
+            "If that DPS can heal themselves, let them - it saves the healers' mana.",
+            "Melee adds come out from behind the wooden wall regularly, in 2 packs of 4. Each pack runs at one player (can be the same one), possibly Brigitte's target - not confirmed. Kill them first.",
+            "It may be threat-related: to be safe, both tanks taunt Brigitte regularly to keep their threat high.",
+            "If a pack goes for someone other than a tank, that player kites it until Tank 2 taunts it off - usually with a shaman's Earthbind Totem.",
+            "Kill all adds, if possible, before pushing her below 20% and starting phase 2.",
+            sep("Phase 2 - Below 20%"),
+            "At 20% Fist of Justice stuns everyone, Lay on Hands heals her to full and she mounts her Scarlet Charger.",
+            "DPS who aren't mana burning kill any adds still alive. Mana burners drain her mana again.",
+            "Her charge (Trampling Charge and Crash) goes to the furthest player: Tank 2 stays furthest away to take it, every X seconds. Tank 2 also takes the far Consecration.",
+            "Three lanes: the tank lane (left or right), the middle (casters, ranged and healers on Star) and the empty lane.",
+            "Melee DPS hit her from the side - Hoof Kick hits behind her, Trampling Charge in front.",
+            "Horses spawn and charge 2 of the 3 lanes at random. Call the safe lane - 'Tank lane', 'Middle' or 'Empty' - and everyone moves there.",
+            "Stormbolt hits hard: overheal the tanks. She casts it less often while the tanks kite her, so tanks kite - but stay in their lane. Stormbolt can be spell reflected.",
+            "Close Quarters Combat Experience doubles her attack speed and physical damage for 10 seconds - tank cooldowns and extra heals while it's up (how to spot it isn't known yet).",
+            "She casts Consecration again while she has mana - now 10% of your health about every second: get out at once.",
         },
     },
 

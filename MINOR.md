@@ -9,3 +9,5 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
 
 - HISTORY.md "Still open" filled in: raids without tactics, trash sections to split out (Fireguard, Onyxian Warder),
   broadcast sections and recommended resistances for the other bosses, Hederine's unverified line, the merge.
+- Brigitte Abbendis (SM) tactics: pre-pull groups and marks, phase 1 run-across and mana burn, phase 2 lanes and
+  horses, written with Lokiy from how Lokiy explains the fight. Placeholders: melee yell, charge interval.

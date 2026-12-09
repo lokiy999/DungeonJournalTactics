@@ -9,7 +9,7 @@ Checked against `DungeonJournalTactics.lua` and DungeonJournal's raid keys on 20
 matches a journal entry).
 
 - **No tactics yet** for Blackwing Lair (Ebonroc & Flamegor has recommended resistances only, `lines` is empty),
-  Zul'Gurub, Scarlet Monastery (only Loksey), LBRS, UBRS and the Emerald Dragons. The current text comes from
+  Zul'Gurub, Scarlet Monastery (Loksey, Brigitte so far; the other six in progress with Lokiy), LBRS, UBRS and the Emerald Dragons. The current text comes from
   Peach's guide (`Tips_Tricks about 40-man content for RL.docx`, on the PC), which covers the world bosses,
   Onyxia and MC: new raids need a source from Lokiy (more of the guide, or Lokiy's own notes).
 - **Trash sections inside a boss entry:** Baron Geddon's "Trash - Fireguard" section was kept there because
@@ -19,5 +19,7 @@ matches a journal entry).
   line); every other entry broadcasts the auto-summary. Curated lines for the other bosses need Lokiy's picks.
 - **Recommended resistances** exist only for Ragnaros (FR 200 buffed) and Ebonroc & Flamegor (FR / SR 200).
   Others the guide implies (e.g. Onyxia FR, Azuregos FrR, Hederine NR) need Lokiy's numbers.
+- **Brigitte placeholders:** her melee yell (X), the charge interval (X), when the melee add packs spawn and
+  whom they go for; Close Quarters Combat Experience: how to see it's active.
 - **Unverified line:** Hederine's Bloating Toxins targeting says "(assumption; might be highest/2nd highest)".
 - **Merge `raid-tactics-content` into `main`** (8 commits ahead) together with DungeonJournal's merge.
