@@ -621,6 +621,25 @@ local TACTICS = {
         },
     },
 
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. All-Consuming Hatred is left
+    -- out until we know when he uses it.
+    fairbanks = {
+        title = "Fairbanks",
+        lines = {
+            sep("Raid setup"),
+            "No more than 4 melee, the tank included: the raid runs 6 ranged, 3 melee and 1 melee tank.",
+            "Bring 2 shamans: they remove the fear with Tremor Totem as soon as it lands.",
+            "Everyone gets their own spot, far enough from everyone else that Stomp never triggers - even during Claustrophobia, when everyone grows.",
+            sep("Pull"),
+            "The tank pulls him to their corner and everyone starts dealing damage. After that it's a tank and spank, as long as people keep to their spots and the damage is high enough.",
+            sep("Mechanics"),
+            "Panic: stacks build over time, and at 10 you're feared for 8 seconds. The shamans' Tremor Totem removes the fear; if you were feared, go straight back to your spot.",
+            "Blasphemous Vitality: he heals 1% of his health every 5 seconds. Mortal Strike helps against it.",
+            "Power Word: Barrier: dispelling the shield is good, but usually the raid just burns through it.",
+            "Bile Vomit: not a big issue, the raid usually ignores it.",
+        },
+    },
+
     -- Blackwing Lair test entry - resistances-only, no tactics text yet.
     -- Ebonroc and Flamegor are fought together as one encounter (BWL.lua's
     -- "ebonroc_flamegor" key), so one entry covers both.

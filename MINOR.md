@@ -15,3 +15,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   stairs, Death Wish cooldowns, the Trainees after the kill. Written with Lokiy.
 - SM Herod: 2.7 sec to get in on the Bladestorm yell, immune during Bladestorm, Echo Clap reaches 50 yards.
 - Brother Michael (SM) tactics: positions, the tank swap at 2 stacks, Inner Fire, Soulbind, Curse of Thorns, Kick and the death realm, melee on the boss. Written with Lokiy.
+- Fairbanks (SM) tactics: raid setup (max 4 melee, 2 shamans for Tremor Totem), fixed spots against Stomp, Panic, Barrier. Written with Lokiy.
