@@ -13,3 +13,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   horses, written with Lokiy from how Lokiy explains the fight. Placeholders: melee yell, charge interval.
 - Herod (SM) tactics: positions, Blades of Light, Echo Clap, Demoralized, Bladestorm pull-in and the walk up the
   stairs, Death Wish cooldowns, the Trainees after the kill. Written with Lokiy.
+- SM Herod: 2.7 sec to get in on the Bladestorm yell, immune during Bladestorm, Echo Clap reaches 50 yards.
