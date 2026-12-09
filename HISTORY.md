@@ -9,7 +9,7 @@ Checked against `DungeonJournalTactics.lua` and DungeonJournal's raid keys on 20
 matches a journal entry).
 
 - **No tactics yet** for Blackwing Lair (Ebonroc & Flamegor has recommended resistances only, `lines` is empty),
-  Zul'Gurub, Scarlet Monastery (Loksey, Brigitte, Vishas, Herod, Brother Michael, Fairbanks so far; Doan and Mograine & Whitemane in progress with Lokiy), LBRS, UBRS and the Emerald Dragons. The current text comes from
+  Zul'Gurub, Scarlet Monastery (Loksey, Brigitte, Vishas, Herod, Brother Michael, Doan, Fairbanks so far; Mograine & Whitemane in progress with Lokiy), LBRS, UBRS and the Emerald Dragons. The current text comes from
   Peach's guide (`Tips_Tricks about 40-man content for RL.docx`, on the PC), which covers the world bosses,
   Onyxia and MC: new raids need a source from Lokiy (more of the guide, or Lokiy's own notes).
 - **Trash sections inside a boss entry:** Baron Geddon's "Trash - Fireguard" section was kept there because

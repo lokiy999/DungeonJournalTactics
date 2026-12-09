@@ -646,6 +646,30 @@ local TACTICS = {
         },
     },
 
+    -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight.
+    doan = {
+        title = "Doan",
+        lines = {
+            sep("All stances"),
+            "His stances come in random order, and the same one can come several times in a row. BigWigs usually shows which one he's in.",
+            "Damage on Doan comes off his mana first; his health only drops once the mana is gone. Mana burning helps if it's more efficient than dealing damage.",
+            "Blink: after a stance swap he teleports and loses threat - the tank taunts him back.",
+            "Evocation: no kick rotation needed unless it becomes a problem.",
+            sep("Arcane stance"),
+            "Hold your debuffs: Siphon Magic purges them and gives him mana for each one.",
+            "Arcane Ward: Arcane casters switch to another spell school.",
+            "Greater Polymorph and Slow: anyone who can dispel does.",
+            sep("Frost stance"),
+            "Numbing Cold: move every few seconds. You turn blue when it starts building up.",
+            "Frost Ward: Frost casters switch to another spell school.",
+            "Icebolt: healers start with a quick heal (it takes the -90%), then bigger ones.",
+            sep("Fire stance"),
+            "The tank tanks him around the middle of the room. Dragon Breath still sets the bookshelves on fire, but from there the raid stays out of reach of the burning shelves.",
+            "Fire Ward: Fire casters switch to another spell school.",
+            "Great Polymorph: dispel it.",
+        },
+    },
+
     -- Written with Lokiy 2026-12-09 from how Lokiy explains the fight. All-Consuming Hatred is left
     -- out until we know when he uses it.
     fairbanks = {

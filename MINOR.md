@@ -17,3 +17,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
 - Brother Michael (SM) tactics: positions, the tank swap at 2 stacks, Inner Fire, Soulbind, Curse of Thorns, Kick and the death realm, melee on the boss. Written with Lokiy.
 - Fairbanks (SM) tactics: raid setup (max 4 melee, 2 shamans for Tremor Totem), fixed spots against Stomp, Panic, Barrier. Written with Lokiy.
 - Vishas (SM) tactics: positions and tables, his aura, Shared Sentence to the reflector, Atonement, Ordeal Grip. Written with Lokiy.
+- Doan (SM) tactics: random stances, mana first, taunt after Blink, per-stance ward switches, debuffs, Numbing Cold, Fire stance in the middle. Written with Lokiy.
